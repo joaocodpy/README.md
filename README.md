@@ -5,9 +5,37 @@
 
 <br>
 
-<img src="https://img.shields.io/badge/Python-Learning-7C3AED?style=for-the-badge&logo=python&logoColor=white" alt="Python Learning" />
-<img src="https://img.shields.io/badge/Focus-Programming-181717?style=for-the-badge&logo=github&logoColor=white" alt="Programming" />
-<img src="https://img.shields.io/badge/Status-Developing-6D28D9?style=for-the-badge" alt="Developing" />
+<img src="https://img.shields.io/badge/Python-Learning?style=flat&labelColor=241044&color=7C3AED&logo=python&logoColor=white" alt="Python Learning" />
+<img src="https://img.shields.io/badge/Focus-Programming?style=flat&labelColor=181717&color=54258D&logo=github&logoColor=white" alt="Programming Focus" />
+<img src="https://img.shields.io/badge/Status-Developing?style=flat&labelColor=241044&color=6D28D9" alt="Developing" />
+
+</div>
+
+---
+
+<div align="center">
+
+## ⭐ `Featured Project | Projeto em Destaque`
+
+### 🐍 PYTHON ESTUDOS
+
+<a href="https://github.com/joaocodpy/python-estudos">
+
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=joaocodpy&repo=python-estudos&theme=tokyonight&hide_border=true" alt="Python Estudos Repository" />
+
+</a>
+
+<br>
+
+<a href="https://github.com/joaocodpy/python-estudos">
+<img src="https://img.shields.io/badge/PYTHON%20PROJECTS%20%2F%20CLIQUE%20AQUI%20%E2%86%92-7C3AED?style=flat&labelColor=7C3AED&color=7C3AED&logo=github&logoColor=white" alt="Python Projects / Clique aqui" />
+</a>
+
+<br>
+
+🇧🇷 Meu espaço de estudos, exercícios, projetos e evolução na programação.
+
+🇺🇸 My space for programming studies, exercises, projects and continuous improvement.
 
 </div>
 
@@ -79,33 +107,13 @@ I'm a programming student currently dedicated to learning Python and developing 
 
 <br><br>
 
-<img src="https://img.shields.io/badge/Python-Currently%20Learning-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python currently learning" />
+<img src="https://img.shields.io/badge/Python-Currently%20Learning?style=flat&labelColor=241044&color=3776AB&logo=python&logoColor=white" alt="Python currently learning" />
 
 </div>
 
 ---
 
-## `04. Featured Project | Projeto em Destaque`
-
-<div align="center">
-
-<a href="https://github.com/joaocodpy/python-estudos">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=joaocodpy&repo=python-estudos&theme=tokyonight&hide_border=true" alt="Python Estudos Repository" />
-</a>
-
-</div>
-
-**🇧🇷 Python Estudos**
-
-Repositório dedicado ao aprendizado de Python, com exercícios, experimentos e práticas para desenvolver minhas habilidades de programação.
-
-**🇺🇸 Python Studies**
-
-A repository dedicated to learning Python through exercises, experiments and practical coding activities to improve my programming skills.
-
----
-
-## `05. Development Goals | Objetivos`
+## `04. Development Goals | Objetivos`
 
 <table>
 <tr>
@@ -138,7 +146,7 @@ A repository dedicated to learning Python through exercises, experiments and pra
 
 <div align="center">
 
-## `06. GitHub Analytics | Estatísticas`
+## `05. GitHub Analytics | Estatísticas`
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=joaocodpy&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
 
