@@ -6,7 +6,7 @@
 <br>
 
 <img src="https://img.shields.io/badge/Python-Learning?style=flat&labelColor=241044&color=7C3AED&logo=python&logoColor=white" alt="Python Learning" />
-<img src="https://img.shields.io/badge/Focus-Python%20Projects?style=flat&labelColor=181717&color=54258D&logo=github&logoColor=white" alt="Python Projects" />
+<img src="https://img.shields.io/badge/Python-Projects?style=flat&labelColor=181717&color=54258D&logo=github&logoColor=white" alt="Python Projects" />
 <img src="https://img.shields.io/badge/Status-Developing?style=flat&labelColor=241044&color=6D28D9" alt="Developing" />
 
 </div>
