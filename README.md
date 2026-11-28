@@ -103,7 +103,7 @@ I'm a programming student currently dedicated to learning Python and developing 
 
 ## `03. Technologies | Tecnologias`
 
-<img src="https://skillicons.dev/icons?i=python,github,vscode&theme=dark" alt="Python, GitHub and VS Code" />
+<img src="https://skillicons.dev/icons?i=python,vscode,github&theme=dark" alt="Python, VS Code and GitHub" />
 
 <br><br>
 
