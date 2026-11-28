@@ -108,7 +108,9 @@ I'm a programming student currently dedicated to learning Python and developing 
 <br><br>
 
 <img src="https://img.shields.io/badge/Python-Learning?style=flat&labelColor=241044&color=3776AB&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/VS%20Code-Editor?style=flat&labelColor=181717&color=007ACC&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+
+<img src="https://img.shields.io/badge/VS%20Code-Editor?style=flat&labelColor=181717&color=007ACC&logo=visual-studio-code&logoColor=white" alt="Visual Studio Code" />
+
 <img src="https://img.shields.io/badge/GitHub-Projects?style=flat&labelColor=181717&color=6D28D9&logo=github&logoColor=white" alt="GitHub" />
 
 </div>
