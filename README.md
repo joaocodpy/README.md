@@ -6,7 +6,7 @@
 <br>
 
 <img src="https://img.shields.io/badge/Python-Learning?style=flat&labelColor=241044&color=7C3AED&logo=python&logoColor=white" alt="Python Learning" />
-<img src="https://img.shields.io/badge/Focus-Programming?style=flat&labelColor=181717&color=54258D&logo=github&logoColor=white" alt="Programming Focus" />
+<img src="https://img.shields.io/badge/Focus-Python%20Projects?style=flat&labelColor=181717&color=54258D&logo=github&logoColor=white" alt="Python Projects" />
 <img src="https://img.shields.io/badge/Status-Developing?style=flat&labelColor=241044&color=6D28D9" alt="Developing" />
 
 </div>
@@ -28,7 +28,7 @@
 <br>
 
 <a href="https://github.com/joaocodpy/python-estudos">
-<img src="https://img.shields.io/badge/PYTHON%20PROJECTS%20%2F%20CLIQUE%20AQUI%20%E2%86%92-7C3AED?style=flat&labelColor=7C3AED&color=7C3AED&logo=github&logoColor=white" alt="Python Projects / Clique aqui" />
+<img src="https://img.shields.io/badge/PYTHON%20PROJECTS%20%2F%20CLIQUE%20AQUI%20%E2%86%92-7C3AED?style=flat&labelColor=181717&color=7C3AED&logo=github&logoColor=white" alt="Python Projects / Clique aqui" />
 </a>
 
 <br>
